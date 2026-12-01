@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "running",
+  "type": "timeline",
+  "quality": "showcase",
+  "startedAt": "2026-12-01T03:42:05.861Z",
+  "specification": {
+    "path": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\candidate.json",
+    "sha256": "dc32b4b1e8ccc355baeb305271a37d0a87d5b8db20cf54c7cc7b1c0ca8285354",
+    "bytes": 9222
+  },
+  "artifact": {
+    "path": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\next26-timeline.html"
+  },
+  "stages": {},
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\next26-timeline.finalize.json",
+    "summaryReceipt": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\next26-timeline.finalize-summary.json"
+  },
+  "visualReview": "not-requested"
+}

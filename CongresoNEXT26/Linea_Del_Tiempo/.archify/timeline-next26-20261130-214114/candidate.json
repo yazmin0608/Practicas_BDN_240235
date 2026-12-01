@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "diagram_type": "timeline",
+  "meta": {
+    "title": "Congreso NEXT26 · Línea de tiempo de participación",
+    "subtitle": "Del 23 al 27 de noviembre de 2026 · UTXJ · Yazmin Ariana Esquivel Marquez (240235)",
+    "output": ".archify/timeline-next26-20261130-214114/next26-timeline-v3.html",
+    "locale": "es",
+    "evidence": "observed",
+    "timezone": "America/Mexico_City",
+    "quality_profile": "showcase"
+  },
+  "layout": {
+    "width": 1700,
+    "breaks": "auto"
+  },
+  "lanes": [
+    {
+      "id": "lunes",
+      "label": "Lunes 23 NOV"
+    },
+    {
+      "id": "martes",
+      "label": "Martes 24 NOV"
+    },
+    {
+      "id": "miercoles",
+      "label": "Miércoles 25 NOV"
+    },
+    {
+      "id": "jueves",
+      "label": "Jueves 26 NOV"
+    },
+    {
+      "id": "viernes",
+      "label": "Viernes 27 NOV"
+    }
+  ],
+  "events": [
+    {
+      "id": "lun01",
+      "at": "2026-11-23T09:00:00-06:00",
+      "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
+      "detail": "Conferencia virtual. Dr. Víctor Giovanni Morales Trujillo. Participación con 1 captura de evidencia.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun02",
+      "at": "2026-11-23T10:00:00-06:00",
+      "title": "Innovación digital con IA responsable e inclusiva",
+      "detail": "Conferencia virtual. Dra. Yenny Villuendas-Rey. Sesgos, transparencia y representación equitativa.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun03",
+      "at": "2026-11-23T11:00:00-06:00",
+      "title": "No se acabó el futuro: IA, LLMs y agentes",
+      "detail": "Conferencia virtual. Mtra. Erika Vilches (Microsoft).",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun04",
+      "at": "2026-11-23T13:00:00-06:00",
+      "title": "Hackeando mentes: ingeniería social en México",
+      "detail": "Conferencia virtual. MGTI. Ricardo Luis Ignacio Sánchez.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun05",
+      "at": "2026-11-23T14:00:00-06:00",
+      "title": "Ask Me Anything: ex-Googler y emprendedor en IA responsable",
+      "detail": "Conferencia virtual. Dr. Héctor Manuel Pérez Urbina.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun06",
+      "at": "2026-11-23T15:00:00-06:00",
+      "title": "IA en entornos de desarrollo reales",
+      "detail": "Conferencia virtual. Ing. Irving Jahir Ramírez Flores.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun07",
+      "at": "2026-11-23T16:00:00-06:00",
+      "title": "Arquitectura multimodal para navegación de robots móviles",
+      "detail": "Conferencia virtual. Mtro. Alexander Agudelo Cárdenas. Título original en inglés conservado en la memoria.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "lun08",
+      "at": "2026-11-23T17:00:00-06:00",
+      "title": "Análisis de datos para la toma de decisiones estratégicas",
+      "detail": "Conferencia virtual. Dra. Lesly Katherin Herrera Riveros.",
+      "lane": "lunes",
+      "kind": "default"
+    },
+    {
+      "id": "mar00",
+      "at": "2026-11-24T12:00:00-06:00",
+      "title": "Martes — Sin actividades asignadas",
+      "detail": "No fui seleccionada para asistir el martes. Sin conferencias, talleres, evidencias ni apuntes atribuidos a esta jornada.",
+      "lane": "martes",
+      "kind": "change"
+    },
+    {
+      "id": "mie01",
+      "at": "2026-11-25T09:00:00-06:00",
+      "title": "Análisis de la marcha humana con IA y ambientes virtuales",
+      "detail": "Conferencia presencial. Dr. Juan Carlos González Islas.",
+      "lane": "miercoles",
+      "kind": "default"
+    },
+    {
+      "id": "mie02",
+      "at": "2026-11-25T09:50:00-06:00",
+      "title": "Estado actual de la Inteligencia Artificial",
+      "detail": "Conferencia presencial. Dr. Félix Agustín Castro Espinoza.",
+      "lane": "miercoles",
+      "kind": "default"
+    },
+    {
+      "id": "mie03",
+      "at": "2026-11-25T10:40:00-06:00",
+      "title": "Seguridad informática en la era de la IA",
+      "detail": "Conferencia presencial. Ing. Sergio Cruz Molina.",
+      "lane": "miercoles",
+      "kind": "default"
+    },
+    {
+      "id": "mie04",
+      "at": "2026-11-25T12:00:00-06:00",
+      "title": "Machine Learning: aplicaciones en la salud",
+      "detail": "Conferencia presencial. Dra. Abril Valeria Uriarte Arcia.",
+      "lane": "miercoles",
+      "kind": "default"
+    },
+    {
+      "id": "mie05",
+      "at": "2026-11-25T12:50:00-06:00",
+      "title": "La transición hacia el diagnóstico médico aumentado por IA",
+      "detail": "Conferencia presencial. Dr. Antonio Alarcón Paredes.",
+      "lane": "miercoles",
+      "kind": "default"
+    },
+    {
+      "id": "mie06",
+      "at": "2026-11-25T13:40:00-06:00",
+      "title": "Descifrando el sueño y apnea obstructiva — No realizada",
+      "detail": "Conferencia cancelada por problemas técnicos según el registro de la carpeta original. Sin evidencia ni apuntes.",
+      "lane": "miercoles",
+      "kind": "alert"
+    },
+    {
+      "id": "jue01",
+      "at": "2026-11-26T09:00:00-06:00",
+      "title": "Construyendo tu ventaja desde cero",
+      "detail": "Conferencia magistral. Adolfo Lazzari. 2 registros fotográficos.",
+      "lane": "jueves",
+      "kind": "default"
+    },
+    {
+      "id": "jue02",
+      "at": "2026-11-26T14:00:00-06:00",
+      "title": "Houston, tenemos un bug: pruebas automatizadas y observabilidad",
+      "detail": "Taller presencial en laboratorio. Ing. René Jesús Nochebuena Guerrero. Caso OrbitaKids. 4 registros fotográficos.",
+      "lane": "jueves",
+      "kind": "action"
+    },
+    {
+      "id": "vie01",
+      "at": "2026-11-27T09:00:00-06:00",
+      "title": "Sí todo está saliendo bien, algo estás haciendo mal — No realizada",
+      "detail": "Conferencia cancelada por problemas familiares del ponente. Sin evidencia ni apuntes.",
+      "lane": "viernes",
+      "kind": "alert"
+    },
+    {
+      "id": "vie02",
+      "at": "2026-11-27T10:30:00-06:00",
+      "title": "Transformar en grande",
+      "detail": "Conferencia magistral. Carrillo González. El programa oficial no muestra ponente en esta fila.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie03",
+      "at": "2026-11-27T11:00:00-06:00",
+      "title": "¿IA-tu sabes?",
+      "detail": "Conferencia magistral. L.S.C.A. Raúl Eduardo González Argote.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie04",
+      "at": "2026-11-27T11:30:00-06:00",
+      "title": "Copilotos en el Aula: código, algoritmos y educación con IA",
+      "detail": "Conferencia magistral. Ing. Fernando Alberto Aguilar Cano. El programa oficial no indica ponente en esta fila.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie05",
+      "at": "2026-11-27T12:45:00-06:00",
+      "title": "¿De qué escuela vienes?",
+      "detail": "Conferencia magistral. I.T.I.C. Rodolfo J. Cuevas Cabrera. 3 registros fotográficos.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie06",
+      "at": "2026-11-27T13:30:00-06:00",
+      "title": "Del Código al Dato: construyendo la tecnología del futuro",
+      "detail": "Conferencia magistral. Ing. Uriel Arturo Leal Romero.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie07",
+      "at": "2026-11-27T14:15:00-06:00",
+      "title": "Más Allá del Producto: personas, procesos e innovación",
+      "detail": "Conferencia magistral. I.T.I.C. Edith Calva Pacheco. 2 registros fotográficos.",
+      "lane": "viernes",
+      "kind": "default"
+    },
+    {
+      "id": "vie08",
+      "at": "2026-11-27T15:00:00-06:00",
+      "title": "Ecosistemas Digitales",
+      "detail": "Conferencia magistral. M.B.A. Perla Salcedo Sánchez. 2 registros fotográficos.",
+      "lane": "viernes",
+      "kind": "default"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Participación documentada",
+      "items": [
+        "21 conferencias y 1 taller con participación.",
+        "4 jornadas de asistencia: lunes, miércoles, jueves y viernes.",
+        "30 evidencias visuales: 8 capturas del lunes, 5 registros del miércoles, 2 de la magistral del jueves, 4 del taller y 11 ponencias del viernes."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Lo que no se realizó",
+      "items": [
+        "Martes 24: sin actividades asignadas, sin evidencias y sin apuntes.",
+        "Dos actividades canceladas: miércoles por problemas técnicos y viernes por motivos familiares del ponente.",
+        "Las actividades canceladas aparecen en el recorrido, pero no cuentan como participación."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Cómo leer esta línea",
+      "items": [
+        "Los horarios y títulos provienen de las tarjetas informativas de la carpeta original.",
+        "Los apuntes de la memoria web son síntesis originales, no transcripciones de los ponentes.",
+        "No se consultaron fuentes externas ni se agregaron evidencias artificiales."
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@
 
 La memoria digital de mi participación en el Congreso NEXT26 se encuentra disponible en el siguiente enlace:
 
-### [Consultar mi línea de tiempo interactiva del Congreso NEXT26](https://yazmin0608.github.io/Practicas_BDN_240235/CongresoNEXT26/Linea_Del_Tiempo/)
+### [Consultar mi línea de tiempo interactiva del Congreso NEXT26](https://yazmin0608.github.io/Practicas_BDN_240235/)
 
 También se puede consultar el código fuente y los recursos utilizados desde este repositorio.
 

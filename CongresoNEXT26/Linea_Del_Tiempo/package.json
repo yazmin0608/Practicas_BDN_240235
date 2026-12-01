@@ -1,0 +1,20 @@
+{
+  "name": "next26-memoria-digital",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Memoria digital interactiva de la participación de Yazmin Ariana Esquivel Marquez en el Congreso NEXT26",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-standalone.mjs",
+    "build:vite": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

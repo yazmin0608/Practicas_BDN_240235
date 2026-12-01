@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "be2d4c04-a4e7-4d2f-a5ea-d2980272861c",
+  "status": "current",
+  "command": "deliver",
+  "type": "timeline",
+  "input": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\candidate.json",
+  "output": "C:\\Users\\Yazmin Ariana\\OneDrive\\Documentos\\CUATRIMESTRE 7\\Optativa I. Bases De Datos En La Nube\\7A-IDGDS\\Practicas_BDN_240235\\CongresoNEXT26\\Linea_Del_Tiempo\\.archify\\timeline-next26-20261130-214114\\next26-timeline-v3.html",
+  "specification": {
+    "sha256": "681a6fa580f49fc452cac25eb68fffc82e11478cb2c242ac440f21a5c685755b",
+    "bytes": 9242
+  },
+  "artifact": {
+    "sha256": "757a4ce76cad591eb2b2fa86defdc8dde8b26ff87f458e9f8f274885a7439e8c",
+    "bytes": 885541
+  }
+}
